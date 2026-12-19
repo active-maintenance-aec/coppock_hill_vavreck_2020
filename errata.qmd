@@ -364,10 +364,22 @@ entries <- tribble(
     "A dropped letter, in the sentence that names the estimand. The article spells the term",
     "correctly everywhere else, including in the sentence immediately before this one. Found",
     "by the remaster, which carries the published text across word by word. No quantity is",
-    "involved, so the question this note asks of the other eight entries, what the corrected",
+    "involved, so the question this note asks of the first eight entries, what the corrected",
     "value was the warrant for, does not arise. What the correction restores is that the",
     "sentence defining the estimand spells it, which is the one sentence in the article where",
     "the term is doing definitional work rather than referring back."),
+  "",
+  NA_character_,
+
+  # Entry 10 was added 2026-12-19, after the note was public, so it takes the next free number.
+  10, "bibliographic", "reference_audit", "brief",
+  "The title of Druckman (2001) is missing its last word",
+  "p. 6, refs",
+  "29. J. N. Druckman, On the limits of [[framing]]: Who can frame? J. Polit. 63, 1041--1066 (2001).",
+  "29. J. N. Druckman, On the limits of [[framing effects]]: Who can frame? J. Polit. 63, 1041--1066 (2001).",
+  paste(
+    "Crossref, doi 10.1111/0022-3816.00100, gives the title as \"On the Limits of Framing",
+    "Effects: Who Can Frame?\" The volume, pages, and year are correct as published."),
   "",
   NA_character_
 ) |>
@@ -442,9 +454,9 @@ emit <- function(n) {
 }
 ```
 
-This note lists `r spell(nrow(entries))` errors in "The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments," published in *Science Advances* 6(36), doi [10.1126/sciadv.abc4046](https://doi.org/10.1126/sciadv.abc4046). **None of them changes a conclusion of the paper.** That is an adjudication rather than an assurance: each entry below was taken back to the sentence a referee would have said rests on it, and each note says what the corrected value is now the warrant for. The first eight are recorded because the numbers themselves are wrong and a reader who quoted them would be misled; the ninth is a dropped letter, recorded on the same principle.
+This note lists `r spell(nrow(entries))` errors in "The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments," published in *Science Advances* 6(36), doi [10.1126/sciadv.abc4046](https://doi.org/10.1126/sciadv.abc4046). **None of them changes a conclusion of the paper.** That is an adjudication rather than an assurance: each entry below was taken back to the sentence a referee would have said rests on it, and each note says what the corrected value is now the warrant for. The first eight are recorded because the numbers themselves are wrong and a reader who quoted them would be misled; the ninth is a dropped letter and the tenth a word missing from a title in the reference list, both recorded on the same principle.
 
-Items 1, 2, 3, and 7 are in the main text, items 4, 5, and 8 in section A of the supplementary materials, and items 6 and 9 in Materials and Methods. Every corrected value below is computed from the deposited replication archive ([10.7910/DVN/TN7KWR](https://doi.org/10.7910/DVN/TN7KWR)) at the time this document is rendered. The maintained code is at [github.com/active-maintenance-aec/coppock_hill_vavreck_2020](https://github.com/active-maintenance-aec/coppock_hill_vavreck_2020).
+Items 1, 2, 3, and 7 are in the main text, items 4, 5, and 8 in section A of the supplementary materials, items 6 and 9 in Materials and Methods, and item 10 in the reference list. Every corrected value in items 1 to 8 is computed from the deposited replication archive ([10.7910/DVN/TN7KWR](https://doi.org/10.7910/DVN/TN7KWR)) at the time this document is rendered. The maintained code is at [github.com/active-maintenance-aec/coppock_hill_vavreck_2020](https://github.com/active-maintenance-aec/coppock_hill_vavreck_2020).
 
 ```{r entries-1-2, results="asis"}
 walk(1:2, emit)

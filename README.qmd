@@ -246,7 +246,7 @@ gt |>
     column_spec(6, width = "4.2cm"))
 ```
 
-They are set out as `r n_errata_entries` numbered entries in the note. The ones worth stating in prose here carry the note's numbering.
+The note has `r n_errata_entries` numbered entries: the first eight set these out, entry 9 is a dropped letter, and entry 10 restores the last word of a title in the reference list (Druckman 2001, "On the Limits of Framing Effects"). The ones worth stating in prose here carry the note's numbering.
 
 **Entry 1, the vote choice CATE homogeneity test.** The Results section reports "For the set of conditional average treatment effects (CATEs), P values are 0.0002 and 0.96." Table S2 of the same paper reports 0.0961 for the vote choice CATEs, which is what the code produces. The main text figure is off by a factor of ten, and it is the one that reads as decisive evidence of homogeneity.
 
