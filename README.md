@@ -281,10 +281,12 @@ cell rather than a sentence and is described below.
 
 Published values the code does not produce.
 
-The note has 10 numbered entries: the first eight set these out, entry 9
-is a dropped letter, and entry 10 restores the last word of a title in
-the reference list (Druckman 2001, “On the Limits of Framing Effects”).
-The ones worth stating in prose here carry the note’s numbering.
+The note has 11 numbered entries: the first eight set these out, entry 9
+is a dropped letter, entry 10 restores the last word of a title in the
+reference list (Druckman 2001, “On the Limits of Framing Effects”), and
+entry 11 removes a doubled word from an author affiliation on the title
+page of the supplementary materials. The ones worth stating in prose
+here carry the note’s numbering.
 
 **Entry 1, the vote choice CATE homogeneity test.** The Results section
 reports “For the set of conditional average treatment effects (CATEs), P
@@ -1094,7 +1096,7 @@ because a PDF records the time it was written.
 |:----------|:-----------------------|
 | R version | 4.6.1                  |
 | Platform  | aarch64-apple-darwin23 |
-| Date run  | 2026-12-19             |
+| Date run  | 2026-12-25             |
 
 | Package      | Version    |
 |:-------------|:-----------|

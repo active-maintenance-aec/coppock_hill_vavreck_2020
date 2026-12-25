@@ -381,6 +381,16 @@ entries <- tribble(
     "Crossref, doi 10.1111/0022-3816.00100, gives the title as \"On the Limits of Framing",
     "Effects: Who Can Frame?\" The volume, pages, and year are correct as published."),
   "",
+  NA_character_,
+
+  # Entry 11 was added 2026-12-25. It takes the next free number for the same reason.
+  11, "wording", "reading", "brief",
+  "A doubled word in an author affiliation",
+  "app. p. 1",
+  "Department of [[of]] Political Science, 77 Prospect Street, New Haven, CT",
+  "Department of Political Science, 77 Prospect Street, New Haven, CT",
+  "",
+  "",
   NA_character_
 ) |>
   mutate(across(c(title, published, corrected, note, claim_ids, corrected_values), as.character))
@@ -454,9 +464,9 @@ emit <- function(n) {
 }
 ```
 
-This note lists `r spell(nrow(entries))` errors in "The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments," published in *Science Advances* 6(36), doi [10.1126/sciadv.abc4046](https://doi.org/10.1126/sciadv.abc4046). **None of them changes a conclusion of the paper.** That is an adjudication rather than an assurance: each entry below was taken back to the sentence a referee would have said rests on it, and each note says what the corrected value is now the warrant for. The first eight are recorded because the numbers themselves are wrong and a reader who quoted them would be misled; the ninth is a dropped letter and the tenth a word missing from a title in the reference list, both recorded on the same principle.
+This note lists `r spell(nrow(entries))` errors in "The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments," published in *Science Advances* 6(36), doi [10.1126/sciadv.abc4046](https://doi.org/10.1126/sciadv.abc4046). **None of them changes a conclusion of the paper.** That is an adjudication rather than an assurance: each entry below was taken back to the sentence a referee would have said rests on it, and each note says what the corrected value is now the warrant for. The first eight are recorded because the numbers themselves are wrong and a reader who quoted them would be misled; the ninth is a dropped letter, the tenth a word missing from a title in the reference list, and the eleventh a doubled word in an author affiliation, all recorded on the same principle.
 
-Items 1, 2, 3, and 7 are in the main text, items 4, 5, and 8 in section A of the supplementary materials, items 6 and 9 in Materials and Methods, and item 10 in the reference list. Every corrected value in items 1 to 8 is computed from the deposited replication archive ([10.7910/DVN/TN7KWR](https://doi.org/10.7910/DVN/TN7KWR)) at the time this document is rendered. The maintained code is at [github.com/active-maintenance-aec/coppock_hill_vavreck_2020](https://github.com/active-maintenance-aec/coppock_hill_vavreck_2020).
+Items 1, 2, 3, and 7 are in the main text, items 4, 5, and 8 in section A of the supplementary materials, items 6 and 9 in Materials and Methods, item 10 in the reference list, and item 11 on the title page of the supplementary materials. Every corrected value in items 1 to 8 is computed from the deposited replication archive ([10.7910/DVN/TN7KWR](https://doi.org/10.7910/DVN/TN7KWR)) at the time this document is rendered. The maintained code is at [github.com/active-maintenance-aec/coppock_hill_vavreck_2020](https://github.com/active-maintenance-aec/coppock_hill_vavreck_2020).
 
 ```{r entries-1-2, results="asis"}
 walk(1:2, emit)
